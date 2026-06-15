@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Platform · Financial Firm</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">◆</div>
+        <div>
+          <h1>Agent Platform</h1>
+          <span class="subtitle">Financial Firm · internal</span>
+        </div>
+      </div>
+      <div class="status" id="status">Connecting…</div>
+      <h2>Registered agents</h2>
+      <div id="agent-list" class="agent-list"></div>
+      <div class="hint">
+        Ask anything — the router picks the right agent(s). Try a compound request
+        to trigger a multi-agent workflow.
+      </div>
+    </aside>
+
+    <main class="chat">
+      <div id="messages" class="messages">
+        <div class="welcome">
+          <h2>How can the desk help?</h2>
+          <p>Requests are routed to specialist agents that can reply with text, tables and charts.</p>
+          <div class="suggestions" id="suggestions"></div>
+        </div>
+      </div>
+      <form id="composer" class="composer">
+        <input id="input" type="text" autocomplete="off"
+               placeholder="e.g. Analyse my portfolio and its risk, then check NVDA for compliance" />
+        <button type="submit" id="send">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
